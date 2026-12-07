@@ -4,13 +4,13 @@
 //   RAPIDAPI_KEY=your-key node search.mjs woolworths coffee --specials
 //   RAPIDAPI_KEY=your-key node search.mjs iga "milk 2l" --postcode=3000
 //
-// Stores: coles, woolworths, aldi, iga, harris-farm. Free key (50 calls a month):
+// Stores: coles, woolworths, aldi, iga. Free key (50 calls a month):
 // https://rapidapi.com/highbrowfame/api/australian-supermarket-prices-api-coles-woolworths-aldi
 
 const HOST = 'australian-supermarket-prices-api-coles-woolworths-aldi.p.rapidapi.com';
 const BASE = `https://${HOST}`;
 
-// storeOptions: { postcode: '3000' } or { storeId: '32600' } for IGA, { location: 'Broadway' } for Harris Farm.
+// storeOptions: { postcode: '3000' } or { storeId: '32600' } for IGA.
 export async function search(store, query, { limit = 10, onlySpecials = false, ...storeOptions } = {}) {
     const params = new URLSearchParams({ store, query, limit: String(limit), ...storeOptions });
     if (onlySpecials) params.set('onlySpecials', 'true');
