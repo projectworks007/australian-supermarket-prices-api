@@ -141,10 +141,10 @@ The same key also covers **Woolworths New Zealand**: `GET /grocery-nz/search?sto
 | --- | --- | --- |
 | Basic | free | 50 |
 | Pro | $9.99 | 1,000 |
-| Ultra | $29.99 | 3,000 |
-| Mega | $99.99 | 10,000 |
+| Ultra | $29.99 | 20,000 |
+| Mega | $99.99 | 51,000 |
 
-Figures as shown on the [pricing page](https://rapidapi.com/highbrowfame/api/australian-supermarket-prices-api-coles-woolworths-aldi/pricing) on 16 November 2026; the pricing page always has the current ones.
+Figures as shown on the [pricing page](https://rapidapi.com/highbrowfame/api/australian-supermarket-prices-api-coles-woolworths-aldi/pricing) on 7 December 2026; the pricing page always has the current ones.
 
 ## Other countries
 
