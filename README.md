@@ -1,6 +1,6 @@
-# Australian Supermarket Prices API: Coles, Woolworths, ALDI, IGA and Harris Farm
+# Australian Supermarket Prices API: Coles, Woolworths, ALDI and IGA
 
-Live Australian grocery prices as clean JSON. Search **Coles, Woolworths, ALDI, IGA and Harris Farm** by keyword and get the product name, price, was-price, special, unit price, pack size, image and link, in AUD. One API, one key, the same core fields for every store.
+Live Australian grocery prices as clean JSON. Search **Coles, Woolworths, ALDI and IGA** by keyword and get the product name, price, was-price, special, unit price, pack size, image and link, in AUD. One API, one key, the same core fields for every store.
 
 **[Get a free key on RapidAPI (50 calls a month)](https://rapidapi.com/highbrowfame/api/australian-supermarket-prices-api-coles-woolworths-aldi)** and run the examples below in two minutes.
 
@@ -19,13 +19,12 @@ curl --get "https://australian-supermarket-prices-api-coles-woolworths-aldi.p.ra
 
 | Parameter | Required | Meaning |
 | --- | --- | --- |
-| `store` | yes | `coles`, `woolworths`, `aldi`, `iga` or `harris-farm` |
+| `store` | yes | `coles`, `woolworths`, `aldi` or `iga` |
 | `query` | yes, unless `searchUrl` is given | What you would type into the store's search box, e.g. `milk 2l` |
 | `limit` | no | Maximum products, 1 to 50 (default 20) |
 | `onlySpecials` | no | `true` returns only products on special |
 | `searchUrl` | no | Instead of `query`: a category, specials or product link of the store (Coles, Woolworths, ALDI) |
 | `postcode`, `storeId` | no | IGA only: prices at the IGA store of that postcode or store number |
-| `location` | no | Harris Farm only: the store whose prices to show, e.g. `Broadway` |
 
 `GET /grocery-au/sites` lists the stores and their filters.
 
@@ -88,17 +87,16 @@ Basket total (3 items)
   coles       $25.50
 ```
 
-Add ALDI, IGA or Harris Farm with `--stores=coles,woolworths,aldi`. ALDI sells mostly its own brands, so use generic names there ("butter 250g", "rolled oats 750g").
+Add ALDI or IGA with `--stores=coles,woolworths,aldi`. ALDI sells mostly its own brands, so use generic names there ("butter 250g", "rolled oats 750g").
 
 All outputs on this page are real answers from 16 November 2026.
 
-## IGA and Harris Farm: prices per store
+## IGA: prices per store
 
-IGA and Harris Farm set their prices store by store, so you choose the store:
+IGA sets its prices store by store, so you choose the store:
 
 ```bash
 RAPIDAPI_KEY=your-key python examples/search.py iga "milk 2l" --postcode=3000
-RAPIDAPI_KEY=your-key python examples/search.py harris-farm bananas --location=Broadway
 ```
 
 The answer names the store it used (for the postcode above: the IGA on Flinders Street, Melbourne).
@@ -124,9 +122,8 @@ Per store:
 
 - **Woolworths**: also barcode, half-price flag, health star rating, allergens, ingredients, nutrition and in-store price.
 - **Coles**: also aisle, multi-buy details, special type and purchase limits.
-- **ALDI**: also Special Buys with their dates. ALDI prices are refreshed daily; the answer's `notes` say when.
+- **ALDI**: also Special Buys with their dates. ALDI prices are refreshed weekly; the answer's `notes` say when.
 - **IGA**: the store's own prices and specials with their start and end dates, plus barcode.
-- **Harris Farm**: the chosen store's prices, plus barcode and tags. Refreshed daily; the first answer can take up to 30 seconds.
 
 The same key also covers **Woolworths New Zealand**: `GET /grocery-nz/search?store=woolworths-nz&query=milk`.
 
@@ -156,9 +153,9 @@ Figures as shown on the [pricing page](https://rapidapi.com/highbrowfame/api/aus
 
 ## FAQ
 
-**Do I need an account with the supermarkets?** No. One RapidAPI key covers all five stores.
+**Do I need an account with the supermarkets?** No. One RapidAPI key covers all four stores.
 
-**How fresh are the prices?** Coles, Woolworths and IGA are read when you call the API; ALDI and Harris Farm are refreshed daily. `scrapedAt` on every record shows exactly when.
+**How fresh are the prices?** Coles, Woolworths and IGA are read when you call the API; ALDI is refreshed weekly. `scrapedAt` on every record shows exactly when.
 
 **Can I search several stores in one call?** One store per call. `basket.py` shows how to loop over them.
 
@@ -174,4 +171,4 @@ Figures as shown on the [pricing page](https://rapidapi.com/highbrowfame/api/aus
 
 ---
 
-The example code is MIT licensed. This project is independent and is not affiliated with Coles, Woolworths, ALDI, IGA or Harris Farm Markets. Maintained by highbrow_fame.
+The example code is MIT licensed. This project is independent and is not affiliated with Coles, Woolworths, ALDI or IGA. Maintained by highbrow_fame.
