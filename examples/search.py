@@ -4,9 +4,8 @@ Usage:
     RAPIDAPI_KEY=your-key python search.py coles "milk 2l"
     RAPIDAPI_KEY=your-key python search.py woolworths coffee --specials
     RAPIDAPI_KEY=your-key python search.py iga "milk 2l" --postcode=3000
-    RAPIDAPI_KEY=your-key python search.py harris-farm bananas --location=Broadway
 
-Stores: coles, woolworths, aldi, iga, harris-farm. No dependencies (Python 3.8+).
+Stores: coles, woolworths, aldi, iga. No dependencies (Python 3.8+).
 Free key (50 calls a month):
 https://rapidapi.com/highbrowfame/api/australian-supermarket-prices-api-coles-woolworths-aldi
 """
@@ -24,7 +23,7 @@ BASE = "https://" + HOST
 def search(store, query, limit=10, only_specials=False, **store_options):
     """Returns the API answer: {"site": ..., "count": n, "results": [...], "notes": [...], "problems": [...]}.
 
-    store_options: postcode="3000" or storeId="32600" for IGA, location="Broadway" for Harris Farm.
+    store_options: postcode="3000" or storeId="32600" for IGA.
     """
     params = {"store": store, "query": query, "limit": limit}
     if only_specials:
