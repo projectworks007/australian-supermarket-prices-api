@@ -151,6 +151,11 @@ Figures as shown on the [pricing page](https://rapidapi.com/highbrowfame/api/aus
 - **United Kingdom**: [UK Supermarket Prices API: Tesco, Sainsbury's, Asda, Morrisons](https://rapidapi.com/highbrowfame/api/uk-supermarket-prices-tesco-sainsburys-asda-morrisons), with [code examples](https://github.com/projectworks007/uk-supermarket-prices-api)
 - **New Zealand**: [New Zealand Supermarket Prices API: Woolworths (Countdown)](https://rapidapi.com/highbrowfame/api/new-zealand-supermarket-prices-api-woolworths-countdown)
 
+## Guides
+
+- [Compare Coles, Woolworths and ALDI prices in Python](https://projectworks007.github.io/grocery-prices-api/coles-woolworths-aldi-price-comparison-python.html): best value per kg or litre, store by store, with real output
+- [Every store, field by field](https://projectworks007.github.io/grocery-prices-api/): a page per supermarket with a real answer and code
+
 ## FAQ
 
 **Do I need an account with the supermarkets?** No. One RapidAPI key covers all four stores.
