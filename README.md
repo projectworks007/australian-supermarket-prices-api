@@ -149,7 +149,8 @@ Figures as shown on the [pricing page](https://rapidapi.com/highbrowfame/api/aus
 ## Other countries
 
 - **United Kingdom**: [UK Supermarket Prices API: Tesco, Sainsbury's, Asda, Morrisons](https://rapidapi.com/highbrowfame/api/uk-supermarket-prices-tesco-sainsburys-asda-morrisons), with [code examples](https://github.com/projectworks007/uk-supermarket-prices-api)
-- **New Zealand**: [New Zealand Supermarket Prices API: Woolworths (Countdown)](https://rapidapi.com/highbrowfame/api/new-zealand-supermarket-prices-api-woolworths-countdown)
+- **New Zealand**: [New Zealand Supermarket Prices API: Woolworths (Countdown), PAK'nSAVE, New World](https://rapidapi.com/highbrowfame/api/new-zealand-supermarket-prices-api-woolworths-countdown), with [code examples](https://github.com/projectworks007/new-zealand-supermarket-prices-api)
+- **United States**: [US Grocery Prices API: Whole Foods Market, Trader Joe's](https://rapidapi.com/highbrowfame/api/us-grocery-prices-api-whole-foods-market-trader-joe-s), with [code examples](https://github.com/projectworks007/us-grocery-prices-api)
 
 ## Guides
 
